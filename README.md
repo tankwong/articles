@@ -28,6 +28,7 @@ A curated collection of articles on data and artificial intelligence, chosen for
 | [CXL 3.0 and the Death of the Memory Hierarchy](https://muratkarslioglu.com/blog/cxl-death-of-memory-hierarchy/) | Murat Karslioglu Blog | Murat Karslioglu | 10 Apr 2026 | CXL 1.1 to 3.0 evolution, CXL latency vs. DRAM, RDMA and NVMe, memory pooling and stranded DRAM, Linux CXL and NUMA software gaps |
 | [The GPU Is the New Storage Controller](https://muratkarslioglu.com/blog/gpu-is-the-new-storage-controller/) | Murat Karslioglu Blog | Murat Karslioglu | 22 Apr 2026 | GPU-initiated NVMe I/O (BaM, P2P DMA), KV cache tiering for LLM inference, PCIe topology for GPU-NVMe P2P, DPU-based workarounds |
 | [Why AI agents don't always need long contexts](ai/why-ai-agents-dont-always-need-long-contexts.md) | AlphaSignal | Ben Dickson | 16 Nov 2026 | Context compaction, agent memory, retrieval, inference cost |
+| [RAG gets a 70-year upgrade with Meta's e-means algorithm](ai/rag-gets-a-70-year-upgrade-with-meta-e-means-algorithm.md) | AlphaSignal | Ben Dickson | 22 Nov 2026 | k-means clustering for vector indexes, EMA centroid updates, zero-tuning scaling laws, dead-cluster splitting, fused GPU kernels, Faiss IVF |
 
 ## Disclaimer
 
