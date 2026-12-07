@@ -29,6 +29,7 @@ A curated collection of articles on data and artificial intelligence, chosen for
 | [The GPU Is the New Storage Controller](https://muratkarslioglu.com/blog/gpu-is-the-new-storage-controller/) | Murat Karslioglu Blog | Murat Karslioglu | 22 Apr 2026 | GPU-initiated NVMe I/O (BaM, P2P DMA), KV cache tiering for LLM inference, PCIe topology for GPU-NVMe P2P, DPU-based workarounds |
 | [Why AI agents don't always need long contexts](ai/why-ai-agents-dont-always-need-long-contexts.md) | AlphaSignal | Ben Dickson | 16 Nov 2026 | Context compaction, agent memory, retrieval, inference cost |
 | [RAG gets a 70-year upgrade with Meta's e-means algorithm](ai/rag-gets-a-70-year-upgrade-with-meta-e-means-algorithm.md) | AlphaSignal | Ben Dickson | 22 Nov 2026 | k-means clustering for vector indexes, EMA centroid updates, zero-tuning scaling laws, dead-cluster splitting, fused GPU kernels, Faiss IVF |
+| [Three new efficiency playbooks for AI agents running on local LLMs](ai/3-new-efficiency-playbooks-for-ai-agents-running-on-local-llms.md) | AlphaSignal | Ben Dickson | 6 Dec 2026 | Sub-4-bit quantization and agent error compounding, agent-calibrated PTQ (NariQ), ternary weights with MTP speculative decoding (Bonsai 2.5), latent MoE with SSD/RAM/VRAM tiering (Edge0), choosing models by hardware memory |
 
 ## Disclaimer
 
