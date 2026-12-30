@@ -20,6 +20,7 @@ A curated collection of articles on data and artificial intelligence, chosen for
 | [The end-to-end cost-performance of real-time analytics: Snowflake vs. ClickHouse Cloud](https://clickhouse.com/blog/real-time-analytics-cost-performance-snowflake-vs-clickhouse) | ClickHouse Blog | Tom Schreiber, Mark Needham, Lionel Palacin | 23 Jun 2026 | Full-path real-time benchmark, continuous ingest with materialized views, data freshness, dashboard query latency |
 | [From monolith to Lakebase to LTAP: rethinking the database from storage up](https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage) | Databricks Blog | Reynold Xin | 30 Jun 2026 | Database storage architecture, Lakebase, LTAP, open table formats |
 | [Dispelling LTAP myths](https://www.databricks.com/blog/dispelling-ltap-myths) | Databricks Blog | Sergey Melnik | 12 Nov 2026 | LTAP, replication vs. CDC, consistency, open table formats |
+| [A practical guide to ClickHouse](https://flaviocopes.com/clickhouse/) | Flavio Copes Blog | Flavio Copes | 14 Dec 2026 | Columnar storage for analytical (OLAP) queries, MergeTree sorting key and sparse primary index, ClickHouse vs. Postgres covering index, materialized views for dashboards, batched and async inserts with retry deduplication, updates, deletes and TTL retention |
 
 ## AI
 
